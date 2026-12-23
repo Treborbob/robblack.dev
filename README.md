@@ -13,7 +13,9 @@ Personal site for Rob Black. One page, written as a changelog.
 - pnpm
 - Deployed on Vercel
 
-No database, no auth, no analytics, no cookies.
+No database, no auth, no cookies. Page views are counted with Vercel Web
+Analytics, which is cookieless. The page is static and refreshes once a day, to
+keep the version and the GitHub facts current.
 
 ## Content
 

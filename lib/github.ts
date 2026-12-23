@@ -1,8 +1,18 @@
 /**
- * Public repository facts from the GitHub API, fetched once at build time and
- * baked into the static page. Best effort: any failure returns null and the
- * build renders without them. An optional GITHUB_TOKEN raises the rate limit.
+ * Public repository facts from the GitHub API, baked into the static page and
+ * refreshed with it once a day. An optional GITHUB_TOKEN raises the rate limit.
+ *
+ * A build is best effort: any failure returns null and the page renders
+ * without the facts. A later refresh throws instead when GitHub is unavailable
+ * or rate limiting, so Next.js keeps serving the last good page and retries.
  */
+
+/** Matches `revalidate` in app/page.tsx, which has to be a literal. */
+const REFRESH_SECONDS = 86400;
+
+const isRefresh =
+  process.env.NODE_ENV === "production" &&
+  process.env.NEXT_PHASE !== "phase-production-build";
 
 export interface RepoLanguage {
   name: string;
@@ -60,10 +70,16 @@ async function get<T>(
   const token = process.env.GITHUB_TOKEN;
   if (token) headers.Authorization = `Bearer ${token}`;
   try {
-    const res = await fetch(`${API}${path}`, { headers, cache: "force-cache" });
-    if (!res.ok) return null;
+    const res = await fetch(`${API}${path}`, {
+      headers,
+      next: { revalidate: REFRESH_SECONDS },
+    });
+    // A 404 is an answer (no such workflow, say). Anything else is an outage.
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`GitHub API ${res.status} for ${path}`);
     return { body: (await res.json()) as T, headers: res.headers };
-  } catch {
+  } catch (error) {
+    if (isRefresh) throw error;
     return null;
   }
 }

@@ -1,4 +1,9 @@
-/** Stamped at build time via next.config.ts `env`. Shown in the debug console. */
+import { currentVersion } from "./version";
+
+/**
+ * Shown in the debug console. Stamped at build time via next.config.ts `env`,
+ * except the version, which follows the calendar like the rest of the page.
+ */
 export interface BuildInfo {
   version: string;
   commit: string;
@@ -10,7 +15,7 @@ export interface BuildInfo {
 
 export function buildInfo(): BuildInfo {
   return {
-    version: process.env.NEXT_PUBLIC_SITE_VERSION ?? "dev",
+    version: currentVersion(),
     commit: process.env.NEXT_PUBLIC_COMMIT ?? "local",
     builtAt: process.env.NEXT_PUBLIC_BUILT_AT ?? "",
     next: process.env.NEXT_PUBLIC_NEXT_VERSION ?? "",
