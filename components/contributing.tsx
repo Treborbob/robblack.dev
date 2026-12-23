@@ -7,7 +7,7 @@ export function Contributing() {
       id="contributing"
       file="CONTRIBUTING.md"
       title="How to work with me."
-      lede="For hiring managers, tech leads and anyone about to send the calendar invite."
+      lede="For hiring managers and tech leads."
     >
       <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_17rem] lg:gap-8">
         {contributing.map((block) => (

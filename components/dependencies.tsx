@@ -10,7 +10,7 @@ export function Dependencies() {
       id="dependencies"
       file="package.json"
       title="Dependencies."
-      lede="Pinned, not floating."
+      lede="What I work with."
     >
       <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
         {active.map((group) => (
@@ -45,7 +45,7 @@ export function Dependencies() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-xs text-faint">Retired, not forgotten.</p>
+          <p className="mt-3 text-xs text-faint">No longer maintained.</p>
         </div>
       ))}
     </Section>
