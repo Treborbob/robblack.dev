@@ -30,7 +30,7 @@ const plexMono = IBM_Plex_Mono({
 
 const title = `${person.name} · ${person.role}, Ipswich | Release notes`;
 const description =
-  "Rob Black, senior developer in Ipswich, Suffolk. Shipping since 1999. Developer experience, CI/CD, business systems and AI-first delivery.";
+  "Rob Black, senior developer in Ipswich, Suffolk. Shipping since 1999. Developer experience, CI/CD, business systems and AI-assisted delivery.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://robblack.dev"),

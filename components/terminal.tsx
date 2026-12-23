@@ -145,7 +145,7 @@ function collect(build: BuildInfo, cssTimelines: boolean): SysInfo {
       ? "scroll-driven timelines supported"
       : "scroll-driven timelines unsupported, js fallback armed",
     releases: String(document.querySelectorAll(".release").length),
-    changes: String(document.querySelectorAll(".kind").length),
+    changes: String(document.querySelectorAll(".release .kind").length),
     words: String(
       (document.querySelector("main")?.innerText ?? "").trim().split(/\s+/)
         .length,
@@ -253,15 +253,14 @@ const DISTROS = [
 ];
 
 const FORTUNES = [
-  "It was 2000. It made sense at the time.",
-  "Initial commit. No tests. We were young.",
-  "Someone has to standardise the laptops.",
+  "It made sense at the time.",
+  "Initial commit. No tests.",
+  "Also the in-house IT department, laptops included.",
   "The syndication partner made more.",
-  "Not proud. Very effective.",
+  "Not elegant, but it worked.",
   "Git. Just started using it.",
-  "Side hustles have lifecycles too.",
-  "The judgement is not.",
-  "Start from yes, then work out how, then say what it will cost.",
+  "Not a code issue.",
+  "I still have the IIS logs.",
 ];
 
 function useMatrix(
@@ -643,8 +642,8 @@ export function Terminal({
           args.includes("-l") ||
           args.includes("-a")
         ) {
-          print("drwxr-xr-x  guest  guest  changelog");
           print("drwxr-xr-x  guest  guest  builds");
+          print("drwxr-xr-x  guest  guest  changelog");
           print("drwxr-xr-x  guest  guest  dependencies");
           print("drwxr-xr-x  guest  guest  contributing");
           print("-rw-------  rob    rob    .plans", "dim");

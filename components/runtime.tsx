@@ -61,7 +61,7 @@ function bootLog(build: BuildInfo, cssTimelines: boolean) {
   if (booted) return;
   booted = true;
   const releases = document.querySelectorAll(".release").length;
-  const changes = document.querySelectorAll(".kind").length;
+  const changes = document.querySelectorAll(".release .kind").length;
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const paint = performance
     .getEntriesByType("paint")

@@ -73,32 +73,32 @@ export const person = {
 export const intro = {
   headline: ["Shipping since 1999.", "Still on the latest version."],
   body: [
-    "I'm a senior developer who spends most of his time making delivery smoother for other people: the tooling, pipelines and workflows that sit around the code, as much as the code itself.",
-    "The thread through everything is enablement. Tight feedback loops, fewer manual steps, and environments where a team can do good work without ceremony.",
-    "These days I work AI-first: several models, each briefed with the context, constraints and taste you get from {years} years of shipping. I design the systems, set the standards and decide what merges. Most of the typing is delegated now. The judgement is not.",
+    "I'm a senior developer. I build the systems a business runs on, and the tooling and pipelines that get them shipped.",
+    "Most of my career has come down to the same job: find the slow, manual or error-prone parts of a team's work, and fix them.",
+    "These days AI models write most of the code, working to my briefs. I design the systems, set the standards and decide what merges. After {years} years I have a fair idea of what good looks like, and of what will cause trouble later.",
   ],
 };
 
 export const focusAreas: FocusArea[] = [
   {
-    title: "Developer experience and feedback loops",
+    title: "Developer experience",
     description:
-      "Workflows, linting, release pipelines and quality gates that let teams move faster with less friction and more confidence.",
+      "Linting, CI, release pipelines and quality gates, set up so that problems show up early and releases are routine.",
   },
   {
-    title: "Business systems and practical automation",
+    title: "Business systems and automation",
     description:
-      "Connecting systems, removing repetition, and shipping low-risk changes that are easy for non-developers to adopt.",
+      "Replacing spreadsheets, copy and paste and disconnected tools with systems that people are happy to use.",
   },
   {
-    title: "Mentoring and technical enablement",
+    title: "Mentoring",
     description:
-      "Helping developers debug the awkward problem, raise standards, and make better calls by turning experience into practical guidance.",
+      "Code review, help with the awkward bugs, and passing on what I've learned, some of it the hard way.",
   },
   {
     title: "AI-assisted delivery",
     description:
-      "An AI-first workflow: multiple models, tailored context and constraints, and rigorous review, so the output is what I would have written, sooner and with fewer surprises.",
+      "Several models, clear briefs and fixed constraints, with proper review before anything merges.",
   },
 ];
 
@@ -112,11 +112,11 @@ export const releases: Release[] = [
     changes: [
       {
         kind: "changed",
-        text: "Moved from studio development into business systems engineering, in a regulated environment where reliability and traceability matter more than novelty.",
+        text: "Moved from a games studio to building internal systems, in a regulated environment where things have to be reliable and traceable.",
       },
       {
         kind: "changed",
-        text: "How the code gets written. Models draft against a written brief, hard constraints and a design system they cannot drift from. CI and I review. What they cannot manage, I write.",
+        text: "How the code gets written. AI models draft it against a brief, fixed constraints and a shared design system. CI checks it, I review it, and I write what they can't.",
       },
       {
         kind: "added",
@@ -124,11 +124,11 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Automations that take manual work, duplication and operational risk off the team.",
+        text: "Automation for the repetitive admin and double entry.",
       },
       {
         kind: "added",
-        text: "Shared CI, a versioned design system and some MCP tooling, so every app ships the same way and the AI assistants have something safe to talk to.",
+        text: "Shared CI, a versioned design system and some MCP tooling, so every app is built, tested and released the same way.",
       },
       {
         kind: "fixed",
@@ -136,7 +136,7 @@ export const releases: Release[] = [
       },
       {
         kind: "note",
-        text: "Also the primary technical point of contact and day-to-day internal IT. Someone has to standardise the laptops.",
+        text: "Also the in-house IT department, laptops included.",
       },
     ],
   },
@@ -157,7 +157,7 @@ export const releases: Release[] = [
       },
       {
         kind: "changed",
-        text: "Became the studio's senior technical advisor, bridging leadership, development and QA, and representing the technical view at management meetings and conferences.",
+        text: "Became the studio's senior technical advisor, working between leadership, development and QA, and representing the technical side at management meetings and conferences.",
       },
       {
         kind: "added",
@@ -182,11 +182,11 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Mentoring L1 developers, with code review as a standing responsibility rather than a favour.",
+        text: "Mentoring for L1 developers, and regular code review.",
       },
       {
         kind: "changed",
-        text: "Progress, complications and timeline changes taken to stakeholders in plain English, before they became surprises.",
+        text: "Progress, problems and timeline changes reported to stakeholders in plain English.",
       },
       {
         kind: "note",
@@ -250,7 +250,7 @@ export const releases: Release[] = [
       },
       {
         kind: "removed",
-        text: "2DEVS itself, dissolved in June 2025 after eleven years. Side hustles have lifecycles too.",
+        text: "2DEVS itself, dissolved in June 2025 after eleven years.",
       },
     ],
   },
@@ -267,7 +267,7 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Zero-downtime deploys to live systems with immediate rollback on failure. Standard practice ever since.",
+        text: "Zero-downtime deploys to live systems, with immediate rollback on failure.",
       },
       {
         kind: "added",
@@ -275,7 +275,7 @@ export const releases: Release[] = [
       },
       {
         kind: "changed",
-        text: "Client specifications broken down into costs and timelines, then delivered on them. Self-managed from the first sprint.",
+        text: "Client specifications broken down into costs and timelines, then delivered to them.",
       },
       {
         kind: "deprecated",
@@ -283,7 +283,7 @@ export const releases: Release[] = [
       },
       {
         kind: "note",
-        text: "Microsoft Certified Solutions Developer, Web Applications, 2014. Renewed twice, then quietly retired along with the acronym.",
+        text: "Microsoft Certified Solutions Developer, Web Applications, 2014. Renewed twice. Microsoft has since retired it.",
       },
     ],
   },
@@ -312,7 +312,7 @@ export const releases: Release[] = [
       },
       {
         kind: "fixed",
-        text: "A locked-down core platform, by reshaping its pages with jQuery and AJAX after they had rendered. Not proud. Very effective.",
+        text: "A locked-down core platform, by reshaping its pages with jQuery and AJAX after they had rendered. Not elegant, but it worked.",
       },
       {
         kind: "fixed",
@@ -337,11 +337,11 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Servers, email, firewall, hosting, contractors and all new development. One person, a lot of hats.",
+        text: "Servers, email, firewall, hosting, contractors and all new development.",
       },
       {
         kind: "added",
-        text: "A content-managed bulk email system on HTML and plain-text templates with a dynamic SQL merge. A mail merge, in 2009, by hand.",
+        text: "A content-managed bulk email system on HTML and plain-text templates with a dynamic SQL merge. A mail merge, built by hand.",
       },
       {
         kind: "changed",
@@ -370,7 +370,7 @@ export const releases: Release[] = [
       },
       {
         kind: "note",
-        text: "Two Arcaysis customers followed me out of the door as freelance clients. A good sign, I decided.",
+        text: "Two Arcaysis customers followed me out of the door as freelance clients. I took it as a good sign.",
       },
     ],
   },
@@ -387,7 +387,7 @@ export const releases: Release[] = [
       },
       {
         kind: "changed",
-        text: "Learned relational design and database performance properly, in T-SQL, the way you only learn it when the orders are real.",
+        text: "Learned relational design and database performance properly, in T-SQL, on live shops.",
       },
       {
         kind: "note",
@@ -485,11 +485,11 @@ export const releases: Release[] = [
       },
       {
         kind: "changed",
-        text: "The entire site, from PerlScript to VBScript. It was 2000. It made sense at the time.",
+        text: "The entire site, from PerlScript to VBScript. It made sense at the time.",
       },
       {
         kind: "added",
-        text: "Hardware and software rollouts alongside the sysadmins when the site needed it. Everyone did everything.",
+        text: "Hardware and software rollouts alongside the sysadmins when the site needed it.",
       },
       {
         kind: "note",
@@ -507,7 +507,7 @@ export const releases: Release[] = [
     changes: [
       {
         kind: "added",
-        text: "An early e-commerce site for computer peripherals and a PC build service, through a company I set up with family. Taking card payments online meant persuading a bank, not adding a script tag.",
+        text: "An early e-commerce site for computer peripherals and a PC build service, through a company I set up with family. Taking card payments online meant persuading a bank first.",
       },
       {
         kind: "changed",
@@ -544,7 +544,7 @@ export const releases: Release[] = [
       },
       {
         kind: "note",
-        text: "Initial commit. No tests. We were young.",
+        text: "Initial commit. No tests.",
       },
     ],
   },
@@ -561,9 +561,9 @@ export const projects: Project[] = [
     label: "Internal work-management platform",
     origin: "work",
     description:
-      "The system of record for the business: leads, enquiries, jobs and clients in one place, with boards, reminders and reporting. Shaped around how the team actually works, not the other way round.",
+      "Where the team manages leads, enquiries, jobs and clients, with boards, reminders and reporting. It's the system of record for the business.",
     removed:
-      'Trello, the tracking spreadsheets, and a lot of "did anyone reply?" messages.',
+      "Trello, the tracking spreadsheets, and a lot of chasing people for updates.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -578,9 +578,8 @@ export const projects: Project[] = [
     label: "Applicant and document operations",
     origin: "work",
     description:
-      "Applicant records and their documents, organised properly. Less retyping for staff, and no account for applicants to create and forget. Data protection is built into how it works, not bolted on afterwards.",
-    removed:
-      "Shared folders, web forms and spreadsheets that all had to agree.",
+      "Applicant records and documents in one place. Applicants can send files without creating an account, staff do less retyping, and the data protection rules are part of the system.",
+    removed: "A mix of shared folders, web forms and spreadsheets.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -595,7 +594,7 @@ export const projects: Project[] = [
     label: "Staff leave and absence",
     origin: "work",
     description:
-      "Leave requests, approvals, balances and a shared team calendar. The newest of the three internal apps, built on the foundations of the first two. History is added to, never overwritten: HR questions tend to turn up years later.",
+      "Leave requests, approvals, balances and a shared team calendar. The newest of the three internal apps. Records are added to, never overwritten, so there is always a history to check.",
     removed: "The leave spreadsheets, and a shared calendar kept up by hand.",
     stack: [
       "Next.js 16",
@@ -612,7 +611,7 @@ export const projects: Project[] = [
     origin: "work",
     url: "https://www.paramountvisas.com",
     description:
-      "The public face of the business, rebuilt from scratch. Content lives alongside the code and goes out through the same review and release process, so publishing an article is routine rather than an event.",
+      "The company website, rebuilt from scratch. Articles and pages live in the same repo as the code, and go through the same review and release process.",
     stack: ["Next.js 16", "TypeScript", "Tailwind 4", "Resend", "Vercel"],
   },
   {
@@ -620,7 +619,7 @@ export const projects: Project[] = [
     label: "Shared CI, design system, AI tooling",
     origin: "work",
     description:
-      "The plumbing under all of it: shared CI, a preview of every change before it ships, automated end-to-end tests and releases, and one design system that keeps three apps looking like they came from the same place. Plus some MCP tooling, which lets AI assistants work with business systems inside firm limits. The company's terms, policies and privacy notices run on the same rails: one source, every change reviewed, every published version kept.",
+      "What the apps share: CI, preview environments, end-to-end tests, automated releases and one design system. There is also some MCP tooling, which gives AI assistants limited access to business systems. The company's terms, policies and privacy notices are managed the same way, with every change reviewed and every published version kept.",
     stack: [
       "GitHub Actions",
       "Playwright",
@@ -636,7 +635,7 @@ export const projects: Project[] = [
     repo: "https://github.com/Treborbob/rota",
     icon: "/builds/rota.png",
     description:
-      "A calm, private chore rota for two people and one house. Work is balanced by estimated minutes rather than job counts, the planner is deterministic so the same inputs always give the same week, and every placement carries a reason. Recurrence runs from when a job was actually done, so finishing late never builds a backlog. The planning logic is a pure domain layer with no database or React in it, and the rules are written up properly. No points, no streaks, no leaderboard.",
+      "A private chore rota for two people and one house. It balances work by estimated minutes instead of the number of jobs, gives the same plan for the same inputs, and says why each job landed where it did. Repeat jobs are scheduled from when they were last done, so finishing late doesn't build a backlog. The planning logic has no database or React in it, and the rules are written up. No points, streaks or leaderboard.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -653,7 +652,7 @@ export const projects: Project[] = [
     repo: "https://github.com/Treborbob/gainsayer",
     icon: "/builds/gainsayer.png",
     description:
-      "A slider, the keyboard keys and a mute for the outputs macOS greys out: HDMI, optical, anything that reports no hardware level. Built on Core Audio process taps and a private aggregate device, so there is no driver, no virtual device and nothing to uninstall. It engages only when the default output has no volume control and stands aside when it does. If it crashes, the tap is torn down and the device plays at its normal level. Built for one desk. It will never grow into an audio suite.",
+      "A volume slider, keyboard keys and mute for the outputs macOS won't adjust, such as HDMI and optical. It uses Core Audio process taps and a private aggregate device, so there is no driver to install or remove. It only steps in when the current output has no volume control of its own, and if it crashes the sound carries on at its normal level. I built it for my own desk, and it won't be growing into an audio suite.",
     stack: ["Swift 6", "SwiftUI", "AppKit", "Core Audio", "Swift Testing"],
   },
 ];
@@ -724,36 +723,36 @@ export const dependencies: DependencyGroup[] = [
 
 export const contributing = [
   {
-    title: "How I add value",
+    title: "What I do",
     points: [
-      "Take the repetitive admin off people who have better things to do",
-      "Make the numbers and the paperwork trustworthy",
-      "Translate between what the business wants and what will still run in three years",
+      "Take repetitive admin off people's hands",
+      "Get data and paperwork to a state people can trust",
+      "Turn what the business asks for into something that will still be running in three years",
     ],
   },
   {
     title: "How I approach change",
     points: [
-      "Start from yes, then work out how, then say what it will cost",
-      "Incremental, low-risk improvements over disruptive rewrites",
-      "Reliable systems that are simple to run and easy to understand",
+      "Work out how it could be done, then say what it will cost",
+      "Small, low-risk improvements over big rewrites",
+      "Systems that are simple to run and easy to understand",
     ],
   },
   {
     title: "How I use AI",
     points: [
-      "I know what good looks like, so I can tell when the output is not it",
-      "I brief the model; I own the architecture, the review and the result",
-      "I keep up with what is possible, which is how I know what to ask for",
-      "If it cannot be done with AI, it gets done without it",
+      "Write the brief, the constraints and the standards first",
+      "Own the architecture, the review and the result",
+      "Keep up with what the tools can do, because it keeps changing",
+      "Write it by hand when that's the better option",
     ],
   },
 ];
 
 export const openTo = [
-  "Developer experience and tooling leadership",
-  "Technical mentoring and enablement",
-  "AI-assisted developer workflows",
-  "Internal platforms and productivity systems",
-  "Technical strategy and delivery improvement",
+  "Developer experience and tooling",
+  "Technical mentoring",
+  "AI-assisted development",
+  "Internal platforms and business systems",
+  "Technical strategy and delivery",
 ];
