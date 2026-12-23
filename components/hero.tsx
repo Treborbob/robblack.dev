@@ -69,9 +69,7 @@ export function Hero() {
         >
           <div className="prose-block max-w-[58ch] text-pretty text-lg leading-relaxed text-fg/90">
             {intro.body.map((paragraph) => (
-              <p key={paragraph.slice(0, 24)}>
-                {paragraph.replace("{years}", String(years))}
-              </p>
+              <p key={paragraph.slice(0, 24)}>{paragraph}</p>
             ))}
             <p className="mono mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm">
               <a className="link" href={`mailto:${person.email}`}>

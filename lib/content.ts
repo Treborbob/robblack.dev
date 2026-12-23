@@ -75,7 +75,7 @@ export const intro = {
   body: [
     "I'm a senior developer. I build the systems a business runs on, and the tooling and pipelines that get them shipped.",
     "Most of my career has come down to the same job: find the slow, manual or error-prone parts of a team's work, and fix them.",
-    "These days AI models write most of the code, working to my briefs. I design the systems, set the standards and decide what merges. I also put time into how the models themselves behave: testing them on real work, running some of the smaller ones locally, and having agents check each other. After {years} years I have a fair idea of what good looks like, and of what will cause trouble later.",
+    "I use AI heavily, and I run it the way I'd run a development team. Work is specified before it starts, standards are written down and enforced by automated checks, changes get an independent review, and nothing ships without my approval.",
   ],
 };
 
