@@ -33,6 +33,8 @@ export interface Project {
   name: string;
   label: string;
   description: string;
+  /** What it replaced, shown with the changelog's "Removed" tag. */
+  removed?: string;
   stack: string[];
   origin: ProjectOrigin;
   /** Public source, where there is any. Work builds are private. */
@@ -559,7 +561,9 @@ export const projects: Project[] = [
     label: "Internal work-management platform",
     origin: "work",
     description:
-      "The system of record for the business: leads, enquiries, jobs and clients in one place, with boards, reminders and reporting. Shaped around how the team actually works, not the other way round. Replaced Trello.",
+      "The system of record for the business: leads, enquiries, jobs and clients in one place, with boards, reminders and reporting. Shaped around how the team actually works, not the other way round.",
+    removed:
+      'Trello, the tracking spreadsheets, and a lot of "did anyone reply?" messages.',
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -575,6 +579,8 @@ export const projects: Project[] = [
     origin: "work",
     description:
       "Applicant records and their documents, organised properly. Less retyping for staff, and no account for applicants to create and forget. Data protection is built into how it works, not bolted on afterwards.",
+    removed:
+      "Shared folders, web forms and spreadsheets that all had to agree.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -590,6 +596,7 @@ export const projects: Project[] = [
     origin: "work",
     description:
       "Leave requests, approvals, balances and a shared team calendar. The newest of the three internal apps, built on the foundations of the first two. History is added to, never overwritten: HR questions tend to turn up years later.",
+    removed: "The leave spreadsheets, and a shared calendar kept up by hand.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -613,7 +620,7 @@ export const projects: Project[] = [
     label: "Shared CI, design system, AI tooling",
     origin: "work",
     description:
-      "The plumbing under all of it: shared CI, a preview of every change before it ships, automated end-to-end tests and releases, and one design system that keeps three apps looking like they came from the same place. Plus some MCP tooling, which lets AI assistants work with business systems inside firm limits.",
+      "The plumbing under all of it: shared CI, a preview of every change before it ships, automated end-to-end tests and releases, and one design system that keeps three apps looking like they came from the same place. Plus some MCP tooling, which lets AI assistants work with business systems inside firm limits. The company's terms, policies and privacy notices run on the same rails: one source, every change reviewed, every published version kept.",
     stack: [
       "GitHub Actions",
       "Playwright",

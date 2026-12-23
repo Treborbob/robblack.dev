@@ -68,6 +68,14 @@ export async function Builds() {
                 <p className="max-w-[64ch] leading-relaxed text-fg/90">
                   {project.description}
                 </p>
+                {project.removed ? (
+                  <p className="mt-4 grid max-w-[64ch] gap-1 leading-relaxed sm:grid-cols-[6.5rem_minmax(0,1fr)]">
+                    <span className="kind kind-removed self-start pt-[0.35rem]">
+                      Removed
+                    </span>
+                    <span className="text-fg/90">{project.removed}</span>
+                  </p>
+                ) : null}
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {project.stack.map((item) => (
                     <li key={item} className="tag">
