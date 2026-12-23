@@ -35,8 +35,8 @@ export function Footer() {
           </p>
         </div>
         <p className="mono mt-6 text-xs text-faint">
-          Built with Next.js and Tailwind, deployed on Vercel. No cookies, no
-          skill bars.
+          Built with Next.js, Tailwind and AI, which had to be told to stop
+          being cheesy. No cookies, no skill bars.
         </p>
       </div>
     </footer>

@@ -75,7 +75,7 @@ export const intro = {
   body: [
     "I'm a senior developer. I build the systems a business runs on, and the tooling and pipelines that get them shipped.",
     "Most of my career has come down to the same job: find the slow, manual or error-prone parts of a team's work, and fix them.",
-    "These days AI models write most of the code, working to my briefs. I design the systems, set the standards and decide what merges. After {years} years I have a fair idea of what good looks like, and of what will cause trouble later.",
+    "These days AI models write most of the code, working to my briefs. I design the systems, set the standards and decide what merges. I also put time into how the models themselves behave: testing them on real work, running some of the smaller ones locally, and having agents check each other. After {years} years I have a fair idea of what good looks like, and of what will cause trouble later.",
   ],
 };
 
@@ -116,7 +116,7 @@ export const releases: Release[] = [
       },
       {
         kind: "changed",
-        text: "How the code gets written. AI models draft it against a brief, fixed constraints and a shared design system. CI checks it, I review it, and I write what they can't.",
+        text: "How the code gets written. AI models draft it against a brief, fixed constraints and a shared design system. Separate agents and CI check it, I review it, and I write what they can't.",
       },
       {
         kind: "added",
@@ -629,6 +629,14 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "AI workbench",
+    label: "Local models and agent tooling",
+    origin: "personal",
+    description:
+      "Small tools I've built to get more out of AI models, and to find out where they fall down. One runs private documents through a model on my own machine, so the files themselves never leave it. I chose that model by testing on 333 receipts: the faster one came back empty on nine of them. Another lets separate coding agents claim work and record decisions, so they don't trip over each other. A third looks at how I've been working each week, suggests changes, and checks whether the last ones helped.",
+    stack: ["MCP", "Ollama", "Node", "SQLite", "Python", "Claude Code"],
+  },
+  {
     name: "Rota",
     label: "Household chore planner",
     origin: "personal",
@@ -666,6 +674,8 @@ export const dependencies: DependencyGroup[] = [
       "vscode-extensions",
       "feedback-loops",
       "ai-assisted-delivery",
+      "agent-workflows",
+      "local-models",
       "mcp",
     ],
   },
@@ -741,9 +751,9 @@ export const contributing = [
   {
     title: "How I use AI",
     points: [
-      "Write the brief, the constraints and the standards first",
-      "Own the architecture, the review and the result",
-      "Keep up with what the tools can do, because it keeps changing",
+      "Work out the problem and write the brief before any code",
+      "Have one agent build and another review, then review it myself",
+      "Test models and prompts on real work, and keep what helps",
       "Write it by hand when that's the better option",
     ],
   },
