@@ -67,7 +67,7 @@ export function Hero() {
           className="rise mt-12 grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-20"
           style={{ "--delay": "420ms" } as React.CSSProperties}
         >
-          <div className="prose-block max-w-[58ch] text-lg leading-relaxed text-fg/90">
+          <div className="prose-block max-w-[58ch] text-pretty text-lg leading-relaxed text-fg/90">
             {intro.body.map((paragraph) => (
               <p key={paragraph.slice(0, 24)}>
                 {paragraph.replace("{years}", String(years))}
