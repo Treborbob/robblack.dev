@@ -43,8 +43,8 @@ export default function Page() {
       <Header />
       <main id="main">
         <Hero />
-        <Changelog />
         <Builds />
+        <Changelog />
         <Dependencies />
         <Contributing />
       </main>
