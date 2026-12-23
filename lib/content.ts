@@ -118,7 +118,7 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Waypoint, Vault, Crew and a rebuilt paramountvisas.com. See recent builds below.",
+        text: "Waypoint, Vault, Crew and a rebuilt paramountvisas.com. See recent builds above.",
       },
       {
         kind: "added",

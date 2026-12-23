@@ -3,8 +3,8 @@ import { currentVersion } from "@/lib/version";
 import { Mark } from "./mark";
 
 const nav = [
-  { href: "#changelog", label: "Changelog" },
   { href: "#builds", label: "Builds" },
+  { href: "#changelog", label: "Changelog" },
   { href: "#dependencies", label: "Dependencies" },
   { href: "#contributing", label: "Contributing" },
 ];
