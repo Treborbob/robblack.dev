@@ -37,6 +37,8 @@ export interface Project {
   origin: ProjectOrigin;
   /** Public source, where there is any. Work builds are private. */
   repo?: string;
+  /** Public address, for builds anyone can visit. */
+  url?: string;
   /** App icon under public/, for builds that have one. */
   icon?: string;
 }
@@ -71,7 +73,7 @@ export const intro = {
   body: [
     "I'm a senior developer who spends most of his time making delivery smoother for other people: the tooling, pipelines and workflows that sit around the code, as much as the code itself.",
     "The thread through everything is enablement. Tight feedback loops, fewer manual steps, and environments where a team can do good work without ceremony.",
-    "These days I work AI-first: several models, each briefed with the context, constraints and taste you get from {years} years of shipping. I design the systems, set the standards and read every line. Most of the typing is delegated now. The judgement is not.",
+    "These days I work AI-first: several models, each briefed with the context, constraints and taste you get from {years} years of shipping. I design the systems, set the standards and decide what merges. Most of the typing is delegated now. The judgement is not.",
   ],
 };
 
@@ -116,7 +118,7 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Waypoint, Vault and a rebuilt paramountvisas.com. See recent builds below.",
+        text: "Waypoint, Vault, Crew and a rebuilt paramountvisas.com. See recent builds below.",
       },
       {
         kind: "added",
@@ -124,7 +126,7 @@ export const releases: Release[] = [
       },
       {
         kind: "added",
-        text: "Shared CI, a versioned design system and a few MCP servers, so both apps ship the same way and the AI tooling has something safe to talk to.",
+        text: "Shared CI, a versioned design system and some MCP tooling, so every app ships the same way and the AI assistants have something safe to talk to.",
       },
       {
         kind: "fixed",
@@ -557,7 +559,7 @@ export const projects: Project[] = [
     label: "Internal work-management platform",
     origin: "work",
     description:
-      "The system of record for the business: leads, enquiries, jobs and clients, with kanban boards, reminders and reporting. Case-management logic shaped around how the team actually works. Replaced Trello. Integrates with Vault so a job and its documents stay in step. Preview environments, release discipline and documentation to match.",
+      "The system of record for the business: leads, enquiries, jobs and clients in one place, with boards, reminders and reporting. Shaped around how the team actually works, not the other way round. Replaced Trello.",
     stack: [
       "Next.js 16",
       "TypeScript",
@@ -572,36 +574,51 @@ export const projects: Project[] = [
     label: "Applicant and document operations",
     origin: "work",
     description:
-      "Applicant records and their documents, organised properly: staff review queues, OCR-assisted processing of identity documents, an intake system that tracks what each application still needs, magic-link uploads so applicants never need an account, saved data views for staff, and appointment pack generation. GDPR built in: consent tracking, retention review and audited purge.",
+      "Applicant records and their documents, organised properly. Less retyping for staff, and no account for applicants to create and forget. Data protection is built into how it works, not bolted on afterwards.",
     stack: [
       "Next.js 16",
       "TypeScript",
+      "Tailwind 4",
       "Prisma",
       "PostgreSQL",
-      "Vercel Blob",
-      "Microsoft Entra ID",
+      "Vercel",
+    ],
+  },
+  {
+    name: "Crew",
+    label: "Staff leave and absence",
+    origin: "work",
+    description:
+      "Leave requests, approvals, balances and a shared team calendar. The newest of the three internal apps, built on the foundations of the first two. History is added to, never overwritten: HR questions tend to turn up years later.",
+    stack: [
+      "Next.js 16",
+      "TypeScript",
+      "Tailwind 4",
+      "Prisma",
+      "PostgreSQL",
+      "Vercel",
     ],
   },
   {
     name: "paramountvisas.com",
     label: "Public website rebuild",
     origin: "work",
+    url: "https://www.paramountvisas.com",
     description:
-      "Public-facing rebuild with in-repo content authoring, modern frontend tooling and a deployment pipeline the business can keep updating. Product delivery across content, UX and environments, not just page implementation.",
+      "The public face of the business, rebuilt from scratch. Content lives alongside the code and goes out through the same review and release process, so publishing an article is routine rather than an event.",
     stack: ["Next.js 16", "TypeScript", "Tailwind 4", "Resend", "Vercel"],
   },
   {
     name: "Platform and tooling",
-    label: "Shared CI, design system, MCP servers",
+    label: "Shared CI, design system, AI tooling",
     origin: "work",
     description:
-      "The plumbing under Waypoint and Vault: reusable GitHub Actions workflows with per-PR preview environments on anonymised database branches, nightly end-to-end runs, semantic releases with AI-drafted and sanitised notes, and a versioned design token package with drift checks in CI. Plus a handful of small MCP servers that give AI assistants safe, read-only access to the tools the business already runs on.",
+      "The plumbing under all of it: shared CI, a preview of every change before it ships, automated end-to-end tests and releases, and one design system that keeps three apps looking like they came from the same place. Plus some MCP tooling, which lets AI assistants work with business systems inside firm limits.",
     stack: [
       "GitHub Actions",
       "Playwright",
-      "Neon branches",
       "semantic-release",
-      "Tailwind 4 tokens",
+      "Tailwind 4",
       "MCP",
     ],
   },
@@ -642,12 +659,15 @@ export const dependencies: DependencyGroup[] = [
       "workflow-automation",
       "vscode-extensions",
       "feedback-loops",
+      "ai-assisted-delivery",
+      "mcp",
     ],
   },
   {
     name: "ci-cd",
     packages: [
       "pipeline-design",
+      "github-actions",
       "semantic-versioning",
       "build-and-deploy",
       "sonarqube",
@@ -658,9 +678,12 @@ export const dependencies: DependencyGroup[] = [
     name: "engineering",
     packages: [
       "typescript",
+      "react",
+      "nextjs",
+      "node",
+      "postgresql",
       "csharp",
       "dotnet",
-      "node",
       "pixijs",
       "gsap",
       "sql",
@@ -673,7 +696,7 @@ export const dependencies: DependencyGroup[] = [
       "static-analysis",
       "performance-profiling",
       "automated-testing",
-      "continuous-feedback",
+      "playwright",
     ],
   },
   {

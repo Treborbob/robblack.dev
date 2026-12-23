@@ -49,6 +49,13 @@ export async function Builds() {
                     {projectOrigins[project.origin]}
                   </span>
                 </p>
+                {project.url ? (
+                  <p className="mono mt-3 text-xs">
+                    <a className="link" href={project.url}>
+                      Visit the site
+                    </a>
+                  </p>
+                ) : null}
                 {project.repo ? (
                   <p className="mono mt-3 text-xs">
                     <a className="link" href={project.repo}>
@@ -78,7 +85,7 @@ export async function Builds() {
   );
 }
 
-/** Live-ish facts from the public repo, stamped at build time. */
+/** Facts from the public repo, refreshed with the page once a day. */
 function Facts({ facts }: { facts: RepoFacts }) {
   const summary = [
     facts.commits !== null ? `${facts.commits} commits` : null,
