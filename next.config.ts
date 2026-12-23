@@ -18,11 +18,6 @@ function commitHash(): string {
   }
 }
 
-function siteVersion(): string {
-  const now = new Date();
-  return `${String(now.getUTCFullYear()).slice(-2)}.${String(now.getUTCMonth() + 1).padStart(2, "0")}.0`;
-}
-
 const isDev = process.env.NODE_ENV !== "production";
 
 const csp = [
@@ -56,7 +51,6 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   env: {
-    NEXT_PUBLIC_SITE_VERSION: siteVersion(),
     NEXT_PUBLIC_COMMIT: commitHash(),
     NEXT_PUBLIC_BUILT_AT: new Date().toISOString(),
     NEXT_PUBLIC_NEXT_VERSION: require("next/package.json").version as string,

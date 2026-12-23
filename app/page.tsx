@@ -9,6 +9,9 @@ import { Runtime } from "@/components/runtime";
 import { buildInfo } from "@/lib/build-info";
 import { person } from "@/lib/content";
 
+/** Once a day, so the version and the repo facts stay current between deploys. */
+export const revalidate = 86400;
+
 const personLd = {
   "@context": "https://schema.org",
   "@type": "Person",

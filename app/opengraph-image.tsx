@@ -8,6 +8,8 @@ export const alt =
   "Rob Black. Shipping since 1999. Still on the latest version.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
+/** Shows the current version, so it refreshes with the page. */
+export const revalidate = 86400;
 
 export default async function Image() {
   const [bricolage, plexMono] = await Promise.all([
